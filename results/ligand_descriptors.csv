@@ -1,0 +1,4 @@
+Inhibitor,PubChem_CID,Class,Clinical_Target,MW_Da,LogP,TPSA_Å2,HBD,HBA,RotBonds,Acrylamide_Warhead
+Gefitinib (1st Gen),123631,Reversible ATP-Competitive,EGFR WT (Resistant to T790M),446.91,4.28,68.74,1,7,8,None (Reversible)
+Erlotinib (1st Gen),176870,Reversible ATP-Competitive,EGFR WT (Resistant to T790M),393.44,3.41,74.73,1,7,10,None (Reversible)
+Osimertinib (3rd Gen),71496458,Irreversible Covalent (Cys797),EGFR T790M (Resistant to C797S),499.62,4.51,87.55,2,7,10,Detected (Covalent)

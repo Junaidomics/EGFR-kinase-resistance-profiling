@@ -1,0 +1,4 @@
+Variant,Gatekeeper_Res,Covalent_Res,Sidechain_Vol_790_Å3,Sidechain_Vol_797_Å3,Steric_Clash_Risk,Covalent_Competence
+Wild-Type (WT),Thr (T790),Cys (C797),116.1,108.5,None (Baseline Pocket),Yes (Nucleophilic Thiol Accessible)
+Gatekeeper Mutant (T790M),Met (M790),Cys (C797),162.9,108.5,High (+46.8 Å³ Volumetric Protrusion),Yes (Preserved Cys797)
+Tertiary Mutant (C797S),Thr (T790),Ser (S797),116.1,89.0,Low (Conserved Native Geometry),Ablated (Loss of Covalent Sulfur)

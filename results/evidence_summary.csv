@@ -1,0 +1,6 @@
+Research_Question,Experimental_Evidence,Pipeline_Status,Scientific_Interpretation
+Is Gatekeeper T790 present in WT template?,PDB Chain A Residue 766 is THR,Validated,WT Gatekeeper verified at PDB Thr766
+Is Covalent Site C797 present in WT template?,PDB Chain A Residue 773 is CYS,Validated,WT Covalent tether verified at PDB Cys773
+Does co-crystal ligand AQ4 contact the T790 locus?,Min Distance = 3.406 Å,Validated,T790 resides inside immediate contact shell (<=4.0 Å)
+Is the Osimertinib Michael warhead detected?,SMARTS 'C=CC(=O)N' match count = 1,Validated,Covalent acrylamide chemical feature confirmed
+Are mutational volume clashes quantified?,ΔVol(T790M) = +46.8 Å³,Validated,Steric hindrance directly explains 1st-Gen resistance

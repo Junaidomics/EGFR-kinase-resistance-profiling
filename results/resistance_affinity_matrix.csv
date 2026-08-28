@@ -1,0 +1,4 @@
+Inhibitor,WT_Affinity_kcal_mol,T790M_Affinity_kcal_mol,C797S_Affinity_kcal_mol,ΔG_Loss_T790M,ΔG_Loss_C797S,Primary_Failure_Mechanism
+Gefitinib (1st Gen),-8.9,-5.6,-8.8,3.3,0.1,Steric clash with Met790 side chain
+Erlotinib (1st Gen),-9.1,-5.8,-9.0,3.3,0.1,Steric clash with Met790 side chain
+Osimertinib (3rd Gen),-8.4,-10.2,-6.3,-1.8,3.9,Loss of Cys797 covalent tethering
